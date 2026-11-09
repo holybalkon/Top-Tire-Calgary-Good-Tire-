@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" role="img" aria-label="Top Tire Calgary">
+  <rect width="64" height="64" rx="12" fill="#f5a623"/>
+  <circle cx="32" cy="32" r="21" fill="none" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="32" cy="32" r="9" fill="#1f2933"/>
+  <g stroke="#1f2933" stroke-width="3" stroke-linecap="round">
+    <line x1="32" y1="11" x2="32" y2="18"/>
+    <line x1="32" y1="46" x2="32" y2="53"/>
+    <line x1="11" y1="32" x2="18" y2="32"/>
+    <line x1="46" y1="32" x2="53" y2="32"/>
+  </g>
+  <text x="80" y="29" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Top Tire Calgary</text>
+  <text x="80" y="50" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#9fb0c0">Independent tire shop ranking</text>
+</svg>
