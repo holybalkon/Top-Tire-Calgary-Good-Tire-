@@ -920,3 +920,32 @@ section { padding: 42px 0; }
   .expert-card { flex-direction: column; align-items: center; text-align: center; }
   .expert-verdict { border-left: none; border-top: 3px solid var(--brand); padding: 10px 0 0; text-align: left; }
 }
+
+/* ---------- Added: footer titles (non-heading), method steps, expert independence ---------- */
+.footer-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 0 0 10px; }
+
+.method-steps {
+  list-style: none; counter-reset: step; padding: 0; margin: 16px 0 0;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px;
+}
+.method-steps li {
+  counter-increment: step; position: relative;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); box-shadow: var(--shadow);
+  padding: 22px 22px 22px 56px; color: var(--ink-soft);
+}
+.method-steps li::before {
+  content: counter(step); position: absolute; left: 18px; top: 20px;
+  width: 26px; height: 26px; border-radius: 50%;
+  background: var(--brand); color: var(--ink); font-weight: 700; font-size: 0.85rem;
+  display: flex; align-items: center; justify-content: center;
+}
+.method-steps li strong { display: block; color: var(--ink); margin-bottom: 4px; }
+
+.expert-independence { margin: 4px 0 10px; font-size: 0.92rem; font-weight: 600; color: var(--ink); }
+
+.error-page .intro { margin-left: auto; margin-right: auto; }
+
+.sources { margin-top: 14px; font-size: 0.92rem; }
+.sources summary { cursor: pointer; font-weight: 600; color: var(--ink-soft); }
+.sources ul { margin: 8px 0 0; padding-left: 20px; }
